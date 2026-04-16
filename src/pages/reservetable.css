@@ -1,0 +1,155 @@
+.reserve-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0c0c0c, #1a1a1a);
+  padding: 25px;
+  overflow: hidden;
+}
+
+/* Container */
+.reserve-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  max-width: 1000px;   /* slightly bigger */
+  gap: 25px;
+  align-items: center;
+}
+
+/* Image */
+.reserve-image img {
+  width: 100%;
+  height: 400px;   /* increased */
+  object-fit: cover;
+  border-radius: 14px;
+  filter: brightness(0.85);
+}
+
+/* Form Wrapper */
+.reserve-form-wrapper {
+  background: rgba(255, 255, 255, 0.04);
+  padding: 24px;   /* increased */
+  border-radius: 14px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.18);
+  color: #fff;
+}
+
+/* Heading */
+.reserve-form-wrapper h1 {
+  font-size: 24px;   /* slightly bigger */
+  color: #d4af37;
+  margin-bottom: 6px;
+}
+
+.reserve-subtitle {
+  font-size: 13px;
+  margin-bottom: 14px;
+  color: #bbb;
+}
+
+/* Form */
+.reserve-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Input Group */
+.input-group {
+  position: relative;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 9px;
+  font-size: 12px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 5px;
+  color: #fff;
+  outline: none;
+}
+
+.input-group textarea {
+  height: 65px;
+}
+
+/* Labels */
+.input-group label {
+  position: absolute;
+  left: 9px;
+  top: 9px;
+  font-size: 11px;
+  color: #999;
+  transition: 0.2s;
+}
+
+/* Floating */
+.input-group input:focus + label,
+.input-group input:valid + label,
+.input-group textarea:focus + label,
+.input-group textarea:valid + label {
+  top: -6px;
+  font-size: 9px;
+  color: #d4af37;
+  background: #1a1a1a;
+  padding: 0 4px;
+}
+
+/* Static */
+.static {
+  top: -6px !important;
+  font-size: 9px !important;
+  color: #d4af37;
+}
+
+/* Row */
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row .input-group {
+  flex: 1;
+}
+
+/* Button */
+.reserve-btn {
+  padding: 9px;
+  font-size: 12px;
+  background: #d4af37;
+  color: #000;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reserve-btn:hover {
+  background: #fff;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .reserve-page {
+    height: auto;
+    overflow: auto;
+    padding: 30px 15px;
+  }
+
+  .reserve-container {
+    grid-template-columns: 1fr;
+  }
+
+  .reserve-image img {
+    height: 220px;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+}
